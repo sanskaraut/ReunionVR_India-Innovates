@@ -1,0 +1,21 @@
+{
+  "name": "reunion-vr-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ReunionVR - VR Mental Health Platform Monorepo",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=@reunion-vr/backend-api",
+    "dev:dashboard": "npm run dev --workspace=@reunion-vr/dashboard-web",
+    "build": "npm run build --workspaces",
+    "install:all": "npm install"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "concurrently": "^8.0.0"
+  }
+}
